@@ -55,6 +55,10 @@ bundle exec jekyll serve
 
 If in the process of building the server there is a dependency problem, for example, there is a missing library to install, it is **necessary to delete** the `Gemfile.lock` file so that it is rebuilt with the installed dependency. This list of dependencies is found in the `Gemfile` file (in Python it would be equivalent to the `requirements.txt` file) and the version of each of the installed gems (packages) is specified. Having a list of dependencies is important for future updates as well as knowing the libraries needed to run the server. Once the `Gemfile.lock` file is deleted, the command shown above is launched again and the dependency errors should end.
 
+### Installing Ruby and Jekyll on Mac OS X
+
+Follow the Jekyll [page installation guide](https://jekyllrb.com/docs/installation/macos/).
+
 ### Images size
 
 - For teaser images the required size has to be multiple 600x400px.
